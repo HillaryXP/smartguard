@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Start-Sleep *)",
+      "Bash(npm start *)"
+    ]
+  }
+}
